@@ -311,7 +311,7 @@
     <limit
       lower="0"
       upper="2.0943951023931953"
-      effort="1"
+      effort="100"
       velocity="2" />
   </joint>
   <link
@@ -369,7 +369,7 @@
     <limit
       lower="0"
       upper="0.4745550236172582"
-      effort="1"
+      effort="100"
       velocity="2" />
   </joint>
   <link
@@ -427,7 +427,7 @@
     <limit
       lower="0"
       upper="3.14"
-      effort="1"
+      effort="100"
       velocity="2" />
       <mimic 
         joint="right_thumb_2_joint"
@@ -489,7 +489,7 @@
     <limit
       lower="0"
       upper="3.14"
-      effort="1"
+      effort="100"
       velocity="2" />
       <mimic 
         joint="right_thumb_3_joint"
@@ -503,7 +503,7 @@
         xyz="0.0048965432924319 0.000707788830417878 -0.00883745365301308"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -556,7 +556,7 @@
         xyz="3.77562735170631E-05 -0.0101703967740828 -0.0136494381069971"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -657,7 +657,7 @@
     <limit
       lower="0"
       upper="1.5285593588966337"
-      effort="1"
+      effort="100"
       velocity="2" />
   </joint>
   <link
@@ -715,7 +715,7 @@
     <limit
       lower="0"
       upper="3.14"
-      effort="1"
+      effort="100"
       velocity="2" />
       <mimic 
         joint="right_index_1_joint"
@@ -729,7 +729,7 @@
         xyz="-0.000411923019764227 -0.0123118470405642 -0.00640361541021662"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -782,7 +782,7 @@
         xyz="-0.00116882659469011 -0.0177404684378123 -0.0152714634926817"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -883,7 +883,7 @@
     <limit
       lower="0"
       upper="1.5285593588966337"
-      effort="1"
+      effort="100"
       velocity="2" />
   </joint>
   <link
@@ -941,7 +941,7 @@
     <limit
       lower="0"
       upper="3.14"
-      effort="1"
+      effort="100"
       velocity="2" />
       <mimic 
         joint="right_middle_1_joint"
@@ -955,7 +955,7 @@
         xyz="0.000471532938695406 -0.0138846665754712 -0.0063422335367961"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -1008,7 +1008,7 @@
         xyz="-1.56032137985686E-05 -0.0191696833676399 -0.0160122884402975"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -1109,7 +1109,7 @@
     <limit
       lower="0"
       upper="1.5285593588966337"
-      effort="1"
+      effort="100"
       velocity="2" />
   </joint>
   <link
@@ -1167,7 +1167,7 @@
     <limit
       lower="0"
       upper="3.14"
-      effort="1"
+      effort="100"
       velocity="2" />
       <mimic 
         joint="right_ring_1_joint"
@@ -1181,7 +1181,7 @@
         xyz="0.00109767398054146 -0.0122697321740606 -0.00640361768517552"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -1234,7 +1234,7 @@
         xyz="0.000974578618407327 -0.0177521976538281 -0.015271465020787"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -1335,7 +1335,7 @@
     <limit
       lower="0"
       upper="1.5285593588966337"
-      effort="1"
+      effort="100"
       velocity="2" />
   </joint>
   <link
@@ -1393,7 +1393,7 @@
     <limit
       lower="0"
       upper="3.14"
-      effort="1"
+      effort="100"
       velocity="2" />
       <mimic 
         joint="right_little_1_joint"
@@ -1407,7 +1407,7 @@
         xyz="0.00132747018137316 -0.00844356465788672 -0.00651118992676019"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
@@ -1460,7 +1460,7 @@
         xyz="0.00157850769633822 -0.0143797245335056 -0.0134611237924734"
         rpy="0 0 0" />
       <mass
-        value="0" />
+        value="0.001" />
       <inertia
         ixx="0"
         ixy="0"
